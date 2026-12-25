@@ -1,0 +1,3 @@
+{% import "art.njk" as art %}{% if list.length %}<ul class="posts">
+{% for post in list %}<li><div class="cover">{% if post.data.image %}<img src="{{ post.data.image }}" alt="">{% else %}{{ art.cover(loop.index) }}{% endif %}</div><div><a href="{{ post.url }}">{{ post.data.title }}</a><time datetime="{{ post.date | isoDate }}">{{ post.date | date(lang) }}</time><p>{{ post.data.description }}</p></div></li>
+{% endfor %}</ul>{% else %}<p>{{ ui[lang].noPosts }}</p>{% endif %}

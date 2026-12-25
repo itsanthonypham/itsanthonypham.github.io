@@ -1,0 +1,33 @@
+{
+  "vi": {
+    "role": "[Nghề nghiệp của bạn]",
+    "intro": "[Một hai câu: bạn làm gì, cho ai, và đang quan tâm điều gì.]",
+    "about": [
+      "[Đoạn 1: bạn bắt đầu thế nào và hiện đang làm gì.]",
+      "[Đoạn 2: cách bạn làm việc, hoặc điều bạn thích ngoài công việc.]"
+    ],
+    "skills": ["[Kỹ năng 1]", "[Kỹ năng 2]", "[Kỹ năng 3]", "[Kỹ năng 4]"],
+    "projects": [
+      { "name": "[Tên dự án 1]", "text": "[Dự án giải quyết việc gì, bạn phụ trách phần nào, kết quả ra sao.]", "tech": "[Công nghệ]", "image": "", "url": "" },
+      { "name": "[Tên dự án 2]", "text": "[Mô tả ngắn.]", "tech": "[Công nghệ]", "image": "", "url": "" },
+      { "name": "[Tên dự án 3]", "text": "[Mô tả ngắn.]", "tech": "[Công nghệ]", "image": "", "url": "" }
+    ]
+  },
+  "en": {
+    "role": "[Your job title]",
+    "intro": "[One or two sentences: what you do, who for, and what interests you now.]",
+    "about": [
+      "[Paragraph 1: how you started and what you do today.]",
+      "[Paragraph 2: how you work, or what you enjoy outside work.]"
+    ],
+    "skills": ["[Skill 1]", "[Skill 2]", "[Skill 3]", "[Skill 4]"],
+    "projects": [
+      { "name": "[Project name 1]", "text": "[What it solves, which part was yours, how it turned out.]", "tech": "[Tech]", "image": "", "url": "" },
+      { "name": "[Project name 2]", "text": "[Short description.]", "tech": "[Tech]", "image": "", "url": "" },
+      { "name": "[Project name 3]", "text": "[Short description.]", "tech": "[Tech]", "image": "", "url": "" }
+    ]
+  },
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/itsanthonypham" }
+  ]
+}

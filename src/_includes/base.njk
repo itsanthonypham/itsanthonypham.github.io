@@ -1,0 +1,47 @@
+{% set t = ui[lang] %}{% set other = page.url | otherLang(lang, collections.all) %}<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
+<meta name="description" content="{{ description or profile[lang].intro }}">
+<meta property="og:title" content="{{ title or site.name }}">
+<meta property="og:description" content="{{ description or profile[lang].intro }}">
+{% if page.url != "/404.html" %}<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="{{ t.otherCode }}" href="{{ site.url }}{{ other }}">{% endif %}
+<script>
+// Chọn cảnh trước khi trang hiện: theo lựa chọn đã lưu, nếu chưa có thì theo giờ của người xem.
+{ const h = new Date().getHours(); let t;
+  try { t = localStorage.getItem("time"); } catch {}
+  document.documentElement.dataset.time = t || (h < 5 || h > 18 ? "night" : h < 8 ? "dawn" : h < 16 ? "day" : "sunset"); }
+</script>
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header>
+  <a class="brand" href="{{ t.home }}">{{ site.name }}</a>
+  <nav>
+    <a href="{{ t.home }}#projects">{{ t.projects }}</a>
+    <a href="{{ t.home }}blog/">{{ t.blog }}</a>
+    <a class="lang" href="{{ other }}" lang="{{ t.otherCode }}" hreflang="{{ t.otherCode }}">{{ t.other }}</a>
+  </nav>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer id="contact">
+  {% import "art.njk" as art %}{{ art.land("night", terraces) }}
+  <div>
+    <h2>{{ t.contact }}</h2>
+    <p>{{ t.contactText }}</p>
+    <ul>{% for link in profile.links %}<li><a class="button" href="{{ link.url }}">{{ link.label }}</a></li>{% endfor %}</ul>
+  </div>
+</footer>
+</body>
+</html>

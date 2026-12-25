@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+{% import "art.njk" as art %}
+<section class="writing index">
+  <div>
+    <h1>{{ title }}</h1>
+    {{ art.rice() }}
+  </div>
+  <div>{% set list = collections["posts_" + lang] | newest %}{% include "posts.njk" %}</div>
+</section>

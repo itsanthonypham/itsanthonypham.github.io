@@ -1,0 +1,45 @@
+---
+layout: base.njk
+---
+{% import "art.njk" as art %}{% set t = ui[lang] %}{% set me = profile[lang] %}
+<section class="hero">
+  {{ art.land("day", terraces) }}
+  <div class="intro">
+    <h1>{{ site.name }}</h1>
+    <p class="role">{{ me.role }}</p>
+    <p>{{ me.intro }}</p>
+    <p class="actions"><a class="button" href="#projects">{{ t.projects }}</a><a class="button plain" href="#contact">{{ t.contact }}</a></p>
+    <div class="times" role="group" aria-label="{{ t.timeLabel }}" hidden>{% for time in ["dawn", "day", "sunset", "night"] %}<button type="button" data-set="{{ time }}" aria-pressed="false">{{ t[time] }}</button>{% endfor %}</div>
+  </div>
+</section>
+<section class="about">
+  <div class="photo">{% if site.photo %}<img src="{{ site.photo }}" alt="{{ site.name }}">{% else %}{{ art.portrait() }}{% endif %}</div>
+  <div>
+    <h2>{{ t.about }}</h2>
+    {% for p in me.about %}<p>{{ p }}</p>{% endfor %}
+    <h3>{{ t.skills }}</h3>
+    <ul class="skills">{% for s in me.skills %}<li>{{ art.icon(loop.index0) }}{{ s }}</li>{% endfor %}</ul>
+  </div>
+</section>
+<section class="projects" id="projects">
+  {{ art.trees() }}
+  <h2>{{ t.projects }}</h2>
+  <ul>
+  {% for p in me.projects %}<li>
+    <div class="cover">{% if p.image %}<img src="{{ p.image }}" alt="">{% else %}{{ art.cover(loop.index0) }}{% endif %}</div>
+    <div class="text"><h3>{{ p.name }}</h3><p>{{ p.text }}</p><p class="tech">{{ p.tech }}</p>
+    {% if p.url %}<a href="{{ p.url }}" aria-label="{{ t.view }}: {{ p.name }}">{{ t.view }}</a>{% endif %}</div>
+  </li>{% endfor %}
+  </ul>
+</section>
+<section class="writing">
+  <div>
+    <h2>{{ t.blog }}</h2>
+    {{ art.rice() }}
+  </div>
+  <div>
+    {% set list = collections["posts_" + lang] | newest(3) %}{% include "posts.njk" %}
+    <p><a href="{{ t.home }}blog/">{{ t.allPosts }}</a></p>
+  </div>
+</section>
+<script src="/assets/scene.js" defer></script>

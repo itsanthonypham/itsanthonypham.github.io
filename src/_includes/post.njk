@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+{% import "art.njk" as art %}
+<div class="banner">{{ art.land("banner", terraces) }}</div>
+<article>
+  <h1>{{ title }}</h1>
+  <p class="date"><time datetime="{{ page.date | isoDate }}">{{ page.date | date(lang) }}</time></p>
+  {{ content | safe }}
+  <p class="back-link"><a class="button" href="{{ ui[lang].home }}blog/">{{ ui[lang].allPosts }}</a></p>
+</article>
