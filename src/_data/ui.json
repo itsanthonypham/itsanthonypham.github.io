@@ -1,16 +1,40 @@
 {
   "vi": {
-    "home": "/", "other": "English", "otherCode": "en", "skip": "Đến nội dung chính",
-    "timeLabel": "Đổi cảnh", "dawn": "Bình minh", "day": "Ban ngày", "sunset": "Hoàng hôn", "night": "Đêm",
-    "about": "Giới thiệu", "skills": "Kỹ năng", "projects": "Dự án", "blog": "Bài viết", "contact": "Liên hệ",
-    "view": "Xem dự án", "allPosts": "Tất cả bài viết", "noPosts": "Chưa có bài viết nào.",
-    "contactText": "Bạn có thể tìm mình ở đây:"
+    "home": "/",
+    "other": "English",
+    "otherCode": "en",
+    "skip": "Đến nội dung chính",
+    "about": "Giới thiệu",
+    "skills": "Kỹ năng của tôi",
+    "projects": "Dự án",
+    "blog": "Bài viết",
+    "contact": "Liên hệ",
+    "view": "Xem dự án",
+    "allPosts": "Tất cả bài viết",
+    "noPosts": "Chưa có bài viết nào.",
+    "contactText": "Bạn có thể tìm mình ở đây:",
+    "start": "Trang chủ",
+    "iam": "Tôi là",
+    "cv": "Tải CV",
+    "contactMe": "Liên hệ với tôi"
   },
   "en": {
-    "home": "/en/", "other": "Tiếng Việt", "otherCode": "vi", "skip": "Skip to main content",
-    "timeLabel": "Change the scene", "dawn": "Dawn", "day": "Day", "sunset": "Sunset", "night": "Night",
-    "about": "About", "skills": "Skills", "projects": "Projects", "blog": "Writing", "contact": "Contact",
-    "view": "View project", "allPosts": "All posts", "noPosts": "No posts yet.",
-    "contactText": "You can find me here:"
+    "home": "/en/",
+    "other": "Tiếng Việt",
+    "otherCode": "vi",
+    "skip": "Skip to main content",
+    "about": "About",
+    "skills": "My Skills",
+    "projects": "Projects",
+    "blog": "Writing",
+    "contact": "Contact",
+    "view": "View project",
+    "allPosts": "All posts",
+    "noPosts": "No posts yet.",
+    "contactText": "You can find me here:",
+    "start": "Home",
+    "iam": "I'm",
+    "cv": "Download CV",
+    "contactMe": "Contact me"
   }
 }
